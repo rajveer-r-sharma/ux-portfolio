@@ -8,6 +8,8 @@ Two Next.js static layouts with shared case studies and a project-based résumé
 
 - [Career research](https://rajveer-r-sharma.github.io/ux-portfolio/research/)
 
+- [Portfolio project article](https://rajveer-r-sharma.github.io/ux-portfolio/projects/portfolio/) — draft final record; peer review still pending.
+
 ## Setup
 
 Node 24 or newer. Run `npm ci`, then `npm run dev`. Open http://localhost:3000/ux-portfolio/. Run `npm run build` for the static `out/` directory. GitHub Actions deploys main to Pages. The repository base path is configured in next.config.mjs.
