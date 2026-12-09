@@ -1,0 +1,17 @@
+# Rajveer Sharma — UX/UI portfolio
+
+Two Next.js static layouts with shared case studies and a project-based résumé draft.
+
+- [Layout A](https://rajveer-r-sharma.github.io/ux-portfolio/)
+- [Layout B](https://rajveer-r-sharma.github.io/ux-portfolio/b/)
+- [Build A/B record](https://rajveer-r-sharma.github.io/ux-portfolio/build-ab/)
+
+## Setup
+
+Node 24 or newer. Run `npm ci`, then `npm run dev`. Open http://localhost:3000/ux-portfolio/. Run `npm run build` for the static `out/` directory. GitHub Actions deploys main to Pages. The repository base path is configured in next.config.mjs.
+
+## Credit and limits
+
+Rajveer chose the audience/role, layout A and Next.js, and supplied the personal project decisions and checks. Codex implemented these portfolio layouts and drafted the text. Jishnu implemented the tutoring demo with AI assistance; Rajveer contributed research and review.
+
+LinkedIn not yet created. Résumé draft awaits review. Real classmate A/B testing, timing, career-posting connection and Improve remain pending. No analytics or forms are included. Keep private career reflection in Canvas.
