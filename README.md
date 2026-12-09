@@ -16,4 +16,4 @@ Node 24 or newer. Run `npm ci`, then `npm run dev`. Open http://localhost:3000/u
 
 Rajveer chose the audience/role, layout A and Next.js, and supplied the personal project decisions and checks. Codex implemented these portfolio layouts and drafted the text. Jishnu implemented the tutoring demo with AI assistance; Rajveer contributed research and review.
 
-LinkedIn not yet created. Résumé draft awaits review. Real classmate A/B testing, timing and Improve remain pending. No analytics or forms are included. Keep private career reflection in Canvas.
+LinkedIn not yet created. Rajveer reviewed and confirmed the résumé contribution descriptions on December 9, 2026; it remains a project-based draft. Real classmate A/B testing, timing and Improve remain pending. No analytics or forms are included. Keep private career reflection in Canvas.
