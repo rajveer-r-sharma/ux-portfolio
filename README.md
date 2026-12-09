@@ -8,7 +8,7 @@ Two Next.js static layouts with shared case studies and a project-based résumé
 
 - [Career research](https://rajveer-r-sharma.github.io/ux-portfolio/research/)
 
-- [Portfolio project article](https://rajveer-r-sharma.github.io/ux-portfolio/projects/portfolio/) — draft final record; peer review still pending.
+- [Portfolio project article](https://rajveer-r-sharma.github.io/ux-portfolio/projects/portfolio/) — draft final record; peer comparison recorded; Improve retry pending.
 
 - [Download résumé PDF](https://rajveer-r-sharma.github.io/ux-portfolio/rajveer-sharma-resume.pdf) — reviewed project descriptions, one page.
 
@@ -18,6 +18,9 @@ Node 24 or newer. Run `npm ci`, then `npm run dev`. Open http://localhost:3000/u
 
 ## Credit and limits
 
-Rajveer chose the audience/role, layout A and Next.js, and supplied the personal project decisions and checks. Codex implemented these portfolio layouts and drafted the text. Jishnu implemented the tutoring demo with AI assistance; Rajveer contributed research and review.
+Rajveer chose the audience/role, initially chose layout A and Next.js, then selected B after peer review, and supplied the personal project decisions and checks. Codex implemented these portfolio layouts and drafted the text. Jishnu implemented the tutoring demo with AI assistance; Rajveer contributed research and review.
 
-[LinkedIn profile](https://www.linkedin.com/in/rajveer-sharma-584683455/) supplied by Rajveer and linked from both layouts and the résumé. Rajveer reviewed and confirmed the résumé contribution descriptions on December 9, 2026; it remains a project-based draft. Real classmate A/B testing, timing and Improve remain pending. No analytics or forms are included. Keep private career reflection in Canvas.
+[LinkedIn profile](https://www.linkedin.com/in/rajveer-sharma-584683455/) supplied by Rajveer and linked from both layouts and the résumé. Rajveer reviewed and confirmed the résumé contribution descriptions on December 9, 2026; it remains a project-based draft. Jishnu’s A/B comparison is recorded, and I chose B. No timings were measured. Improve changes are implemented; the retry and reciprocal review are pending. No analytics or forms are included. Keep private career reflection in Canvas.
+
+- [Improve record](https://rajveer-r-sharma.github.io/ux-portfolio/improve/)
+- [Feedback and retry issue #1](https://github.com/rajveer-r-sharma/ux-portfolio/issues/1)
