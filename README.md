@@ -24,3 +24,7 @@ Rajveer chose the audience/role, initially chose layout A and Next.js, then sele
 
 - [Improve record](https://rajveer-r-sharma.github.io/ux-portfolio/improve/)
 - [Feedback and retry issue #1](https://github.com/rajveer-r-sharma/ux-portfolio/issues/1)
+
+## Homepage review follow-up
+
+[Issue #2](https://github.com/rajveer-r-sharma/ux-portfolio/issues/2): replace internal layout/progress wording on both homepages with concrete project summaries. Navigation now describes the views as Project stories and Project gallery. The tutoring project remains labelled in progress; detailed status and process evidence remain in the case studies and records. Reviewer retry is pending.

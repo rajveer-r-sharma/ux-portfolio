@@ -3,6 +3,7 @@ export const projects=[
   {
     "slug": "class-staple",
     "name": "Class Staple",
+    "outcome": "A demo store where shoppers can choose a shirt, check the total and find their saved order after reloading.",
     "tag": "Brand & interface design",
     "status": "Both demo checkouts live · Version A chosen · peer fixes and retries completed",
     "problem": "Help students picture a simple white tee in their everyday outfit.",
@@ -20,6 +21,7 @@ export const projects=[
   {
     "slug": "peer-tutoring",
     "name": "Peer tutoring",
+    "outcome": "Working demo · In progress. Students can choose a subject, compare tutors and prices, and save a booking in their browser.",
     "tag": "Research & usability review",
     "status": "Both booking demos live · my checks recorded · team feedback follow-ups pending",
     "problem": "Help a student find a tutor, price and available time for one session.",
