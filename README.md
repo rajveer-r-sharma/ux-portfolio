@@ -28,3 +28,5 @@ Rajveer chose the audience/role, initially chose layout A and Next.js, then sele
 ## Homepage review follow-up
 
 [Issue #2](https://github.com/rajveer-r-sharma/ux-portfolio/issues/2): replace internal layout/progress wording on both homepages with concrete project summaries. Navigation now describes the views as Project stories and Project gallery. The tutoring project remains labelled in progress; detailed status and process evidence remain in the case studies and records. Reviewer retry is pending.
+
+[Issue #3](https://github.com/rajveer-r-sharma/ux-portfolio/issues/3): Class Staple and Peer tutoring case studies now have project-specific browser titles and descriptions. The portfolio design case study already had its own title. Reviewer retry is pending.
