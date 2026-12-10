@@ -32,3 +32,7 @@ Rajveer chose the audience/role, initially chose layout A and Next.js, then sele
 [Issue #3](https://github.com/rajveer-r-sharma/ux-portfolio/issues/3): Class Staple and Peer tutoring case studies now have project-specific browser titles and descriptions. The portfolio design case study already had its own title. Reviewer retry is pending.
 
 [Issue #4](https://github.com/rajveer-r-sharma/ux-portfolio/issues/4): both homepages now link directly to the live tutoring demo. Its illustration labels the time as an example and states that it is not a booking form; the button-like time border is removed. Reviewer retry is pending.
+
+## Research submission record
+
+The public Research page links the three received portfolio issues, their published fixes, and the three reciprocal issues. Personal retries remain pending despite closed issue status. Original employer sources were rechecked on December 10, 2026. The full reflection and private Canvas submission text remain outside this repository; no Canvas submission is claimed.
